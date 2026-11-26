@@ -1,0 +1,222 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "c3f2d2ec-0627-4114-adde-83437a2a70c7")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 116.84 128.27)
+		(size 22.86 26.035)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3d722f92-2c9a-432f-9b04-f4adf1bfea43")
+		(property "Sheetname" "Camera"
+			(at 116.84 127.5584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Camera.kicad_sch"
+			(at 116.84 154.8896 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Timelapse"
+				(path "/c3f2d2ec-0627-4114-adde-83437a2a70c7"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 29.845)
+		(size 29.845 37.465)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "4316cde8-16e0-481d-b354-8a8826175246")
+		(property "Sheetname" "Power"
+			(at 162.56 29.1334 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 162.56 67.8946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Timelapse"
+				(path "/c3f2d2ec-0627-4114-adde-83437a2a70c7"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 161.925 85.725)
+		(size 30.48 31.115)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5549644c-ddf2-4fe2-bd2e-8f74dde636f1")
+		(property "Sheetname" "RTC"
+			(at 161.925 85.0134 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RTC.kicad_sch"
+			(at 161.925 117.4246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL" input
+			(at 161.925 88.9 180)
+			(uuid "94366fc6-af4c-4c56-915f-2be1c568e3f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA" input
+			(at 161.925 91.44 180)
+			(uuid "4ae28b0d-a71e-48ef-be1f-7c1f4c4960d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT" input
+			(at 187.96 85.725 90)
+			(uuid "53d33d66-1b85-471a-91e1-e472d97008ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~ALARM" input
+			(at 190.5 85.725 90)
+			(uuid "07d104f7-4dcb-41c0-b853-4546251a3beb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Timelapse"
+				(path "/c3f2d2ec-0627-4114-adde-83437a2a70c7"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 94.615 68.58)
+		(size 45.085 48.895)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "70d615eb-b414-4b6b-b28e-36f590c2320e")
+		(property "Sheetname" "MCU"
+			(at 94.615 67.8684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 94.615 118.0596 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Timelapse"
+				(path "/c3f2d2ec-0627-4114-adde-83437a2a70c7"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
