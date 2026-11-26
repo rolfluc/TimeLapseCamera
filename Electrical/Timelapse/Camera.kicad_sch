@@ -5,4 +5,24 @@
 	(uuid "e486b5fe-618f-4107-b8bb-34f3688e1ad8")
 	(paper "A4")
 	(lib_symbols)
+	(text "TODO FPC "
+		(exclude_from_sim no)
+		(at 131.572 26.924 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cf3bc778-d8dd-4fb9-bb57-755615732532")
+	)
+	(text "TODO choose supported camera. \nTODO likely OV5640"
+		(exclude_from_sim no)
+		(at 131.826 23.368 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d8d18841-fe1a-4716-b08b-21b9412add91")
+	)
 )

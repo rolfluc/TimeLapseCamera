@@ -272,6 +272,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Thought process here. On initial power up, everything comes up as normal.\nAt some point, once properly confiugred / ect, the MCU will cut itself\noff, leaving just the RTC connected / powered. This will require 1 \nphysical switch to cut everything off, and then a load switch to\nallow the RTC to control the power exclusively via the alarm pin"
+		(exclude_from_sim no)
+		(at 139.7 22.606 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2471c8a4-7c1a-445a-80d8-53bfb9731021")
+	)
 	(wire
 		(pts
 			(xy 31.75 66.04) (xy 39.37 66.04)
